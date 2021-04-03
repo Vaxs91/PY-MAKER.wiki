@@ -1,0 +1,6 @@
+``# # # "prefix"skin = CHANGE THE BOT SKIN: !skin ikonik``
+``# # # "prefix"emote = SET THE EMOTE OF THE BOT:  !emote renegade``
+``# # # "prefix"level =  SET THE LEVEL/RANK OF THE BOT: !level 96``
+``# # # "prefix"stop = STOP THE EMOTE OF THE BOT: !stop``
+``# # # "prefix"Sorry for scenario form ikonik Sorry``
+``# # # "prefix"scenario = THE SCENARIO EMOTE OF IKONIK #FREE SCENARIO# # ``
